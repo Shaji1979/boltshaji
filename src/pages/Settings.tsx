@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Settings, Key, Shield, Bell, Zap, Save, Eye, EyeOff, AlertTriangle } from 'lucide-react';
+import { Settings as SettingsIcon, Key, Shield, Bell, Zap, Save, Eye, EyeOff, AlertTriangle } from 'lucide-react';
 import Badge from '../components/ui/Badge';
 
 export default function Settings() {
