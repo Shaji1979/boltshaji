@@ -1,8 +1,8 @@
 import { useMemo, useState } from 'react';
 import {
-  ArrowRight, ArrowUpRight, Check, ChevronDown, ChevronLeft, ChevronRight,
+  ArrowRight, ArrowUpRight, Check, ChevronDown,
   Globe2, Heart, Menu, Minus, Plus, Search, ShieldCheck, ShoppingBag,
-  SlidersHorizontal, Sparkles, Truck, X, Zap, Star, Headphones, Package,
+  SlidersHorizontal, Sparkles, Truck, X, Zap, Headphones, Package,
   Instagram, Facebook, Youtube, Mail, Trash2
 } from 'lucide-react';
 
